@@ -21,8 +21,8 @@
 //! # Example
 //!
 //! ```no_run
-//! let cfg = fold::config_for("com", "example", "myapp")?;
-//! # Ok::<(), fold::Error>(())
+//! let cfg = folders::config_for("com", "example", "myapp")?;
+//! # Ok::<(), folders::Error>(())
 //! ```
 
 pub(crate) mod def;
