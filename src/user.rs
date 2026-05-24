@@ -63,7 +63,7 @@ impl UserDir {
     fn resolve(&self) -> Option<PathBuf> {
         #[cfg(target_os = "linux")]
         {
-            return parse_user_dirs(self.key(), self.linux_rel());
+            parse_user_dirs(self.key(), self.linux_rel())
         }
 
         #[cfg(target_os = "macos")]
