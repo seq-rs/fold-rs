@@ -1,3 +1,4 @@
+#![allow(unused_variables, dead_code)]
 use crate::{Error, Result};
 use std::path::PathBuf;
 
@@ -19,12 +20,8 @@ impl Triple {
         {
             // Fallback to relative path if HOME is found and one is given
             Some(home.join(rel))
-        } else if let Some(abs) = self.abs {
-            // Fallback to absolute path if given
-            Some(PathBuf::from(abs))
         } else {
-            // No result possible
-            None
+            self.abs.map(PathBuf::from)
         }
     }
 }

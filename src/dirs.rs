@@ -1,4 +1,4 @@
-use crate::def::{Dir, Triple};
+use crate::def::{Dir};
 
 pub const CONFIG: Dir = Dir::new()
     .xdg_var("XDG_CONFIG_HOME")
